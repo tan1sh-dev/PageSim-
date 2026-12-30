@@ -1,0 +1,16 @@
+# Sample reference strings. Paste any line into PageSim (w = write).
+
+# Silberschatz textbook string. 3 frames: FIFO 15, LRU 12, OPT 9 faults.
+7,0,1,2,0,3,0,4,2,3,0,3,2,1,2,0,1,7,0,1
+
+# Belady's anomaly. FIFO: 9 faults with 3 frames, 10 with 4.
+1,2,3,4,1,2,5,1,2,3,4,5
+
+# Dirty pages: shows write-backs and why enhanced second chance prefers clean pages.
+1w,2,3,1,4w,5,2,1w,6,3,2,7,1,4
+
+# Loop one page larger than memory: worst case for LRU and FIFO with 3 frames.
+0,1,2,3,0,1,2,3,0,1,2,3,0,1,2,3
+
+# Logical addresses for the Address translation page (256-byte pages, 16-bit addresses).
+0x0123, 0x1F40, 0x0127, 0x3A10w, 0x1F44, 0x5000, 0x0130, 0x3A18, 0x6F00w, 0x1F48

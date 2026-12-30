@@ -1,0 +1,12 @@
+# build output
+pagesim
+pagesim.exe
+pagesim_tests
+pagesim_tests.exe
+*.o
+
+# local editor and tool settings
+.claude/
+
+# Word lock files
+~$*
